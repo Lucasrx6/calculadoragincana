@@ -1,0 +1,29 @@
+{
+  "evento": {
+    "nome": "Gincana Copa Junina 2026",
+    "escola": "Centro de Ensino Fundamental Lobo Guará - CEFLOG",
+    "ano": 2026,
+    "versaoDados": "1.0.0"
+  },
+  "itens": [
+    { "id": "leite-1l",          "nome": "Leite",                                                  "quantidade": "1L",      "categoria": "alimento",    "pontos": 150, "precoMedio": 4.99,  "icone": "milk" },
+    { "id": "milho-pipoca-500g", "nome": "Milho de Pipoca",                                        "quantidade": "500g",    "categoria": "alimento",    "pontos": 200, "precoMedio": 5.00,  "icone": "wheat" },
+    { "id": "leite-coco-200ml",  "nome": "Leite de Coco",                                          "quantidade": "200ml",   "categoria": "alimento",    "pontos": 250, "precoMedio": 6.50,  "icone": "droplets" },
+    { "id": "refrigereco-2l",    "nome": "Refrigereco (Sukita, Mineiro, Kuat, Soda)",              "quantidade": "2L",      "categoria": "bebida",      "pontos": 300, "precoMedio": 7.00,  "icone": "cup-soda" },
+    { "id": "molho-tomate-300g", "nome": "Molho de Tomate",                                        "quantidade": "300g",    "categoria": "alimento",    "pontos": 300, "precoMedio": 2.50,  "icone": "soup" },
+    { "id": "ketchup-320g",      "nome": "Ketchup",                                                "quantidade": "320g",    "categoria": "condimento",  "pontos": 300, "precoMedio": 6.00,  "icone": "droplet" },
+    { "id": "mostarda-320g",     "nome": "Mostarda",                                               "quantidade": "320g",    "categoria": "condimento",  "pontos": 300, "precoMedio": 5.50,  "icone": "droplet" },
+    { "id": "canjica-500g",      "nome": "Milho de Canjica (Branco)",                             "quantidade": "500g",    "categoria": "alimento",    "pontos": 350, "precoMedio": 4.50,  "icone": "wheat" },
+    { "id": "oleo-900ml",        "nome": "Óleo de Soja",                                           "quantidade": "900ml",   "categoria": "alimento",    "pontos": 500, "precoMedio": 6.00,  "icone": "droplets" },
+    { "id": "coco-ralado-500g",  "nome": "Coco Ralado",                                            "quantidade": "500g",    "categoria": "alimento",    "pontos": 550, "precoMedio": 28.00, "icone": "star" },
+    { "id": "batata-palha-500g", "nome": "Batata-Palha",                                           "quantidade": "500g",    "categoria": "alimento",    "pontos": 600, "precoMedio": 14.00, "icone": "utensils" },
+    { "id": "refri-premium-2l",  "nome": "Refrigerante Premium (Coca-Cola, Fanta, Guaraná, Sprite, Pepsi)", "quantidade": "2L", "categoria": "bebida", "pontos": 600, "precoMedio": 10.00, "icone": "cup-soda" },
+    { "id": "leite-cond-395g",   "nome": "Leite Condensado",                                       "quantidade": "395g",    "categoria": "alimento",    "pontos": 700, "precoMedio": 6.00,  "icone": "milk" },
+    { "id": "amendoim-500g",     "nome": "Amendoim",                                               "quantidade": "500g",    "categoria": "alimento",    "pontos": 700, "precoMedio": 9.00,  "icone": "cherry" },
+    { "id": "salsicha-1kg",      "nome": "Salsicha",                                               "quantidade": "1kg",     "categoria": "alimento",    "pontos": 900, "precoMedio": 15.00, "icone": "beef" },
+    { "id": "guardanapo",        "nome": "Guardanapo (Pacote)",                                    "quantidade": "Pacote",  "categoria": "descartavel", "pontos": 200, "precoMedio": 4.00,  "icone": "square" },
+    { "id": "colher-descart",    "nome": "Colher descartável (Grande)",                            "quantidade": "Pacote",  "categoria": "descartavel", "pontos": 300, "precoMedio": 7.00,  "icone": "utensils" },
+    { "id": "copo-300ml",        "nome": "Copo descartável 300ml",                                 "quantidade": "Pacote",  "categoria": "descartavel", "pontos": 450, "precoMedio": 8.00,  "icone": "cup-soda" },
+    { "id": "prendas-pescaria",  "nome": "Prendas Pescaria (Brinquedos novos na embalagem)",       "quantidade": "Unidade", "categoria": "descartavel", "pontos": 800, "precoMedio": 25.00, "icone": "gift" }
+  ]
+}
