@@ -1,9 +1,9 @@
 const COLORS = [
-  '#D62828', '#FCBF49', '#2A9D8F',
-  '#F77F00', '#D62828', '#FCBF49',
-  '#2A9D8F', '#D62828', '#F77F00',
-  '#FCBF49', '#2A9D8F', '#D62828',
-  '#FCBF49', '#F77F00',
+  '#FF2A54', '#FFD700', '#00FFA3',
+  '#D9183B', '#FF2A54', '#FFD700',
+  '#00FFA3', '#FF2A54', '#D9183B',
+  '#FFD700', '#00FFA3', '#FF2A54',
+  '#FFD700', '#D9183B',
 ];
 
 const FLAG_WIDTH = 22;
@@ -18,13 +18,13 @@ export default function BandeirinhasSVG() {
     <svg
       viewBox={`0 0 ${TOTAL_WIDTH} 62`}
       xmlns="http://www.w3.org/2000/svg"
-      className="w-full block"
+      className="w-full block drop-shadow-[0_0_8px_rgba(255,215,0,0.5)]"
       aria-hidden="true"
     >
       {/* Rope */}
       <path
         d={`M0,${ROPE_Y} Q${TOTAL_WIDTH * 0.25},${ROPE_Y + 6} ${TOTAL_WIDTH * 0.5},${ROPE_Y} Q${TOTAL_WIDTH * 0.75},${ROPE_Y - 4} ${TOTAL_WIDTH},${ROPE_Y + 3}`}
-        stroke="#6B4423"
+        stroke="rgba(255,255,255,0.2)"
         fill="none"
         strokeWidth="1.8"
         strokeLinecap="round"
@@ -53,7 +53,7 @@ export default function BandeirinhasSVG() {
       {COLORS.slice(0, NUM_FLAGS).map((_, i) => {
         const cx = SPACING * (i + 1);
         return (
-          <circle key={`dot-${i}`} cx={cx} cy={ROPE_Y} r="2" fill="#6B4423" />
+          <circle key={`dot-${i}`} cx={cx} cy={ROPE_Y} r="2" fill="rgba(255,255,255,0.4)" />
         );
       })}
     </svg>

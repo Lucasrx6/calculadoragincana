@@ -4,24 +4,41 @@
 
 @layer base {
   body {
-    font-family: var(--font-nunito), sans-serif;
-    background-color: #FFFBF0;
+    font-family: var(--font-inter), sans-serif;
+    background-color: #0A0A1A;
     background-image:
-      radial-gradient(ellipse at 15% 15%, rgba(252, 191, 73, 0.10) 0%, transparent 55%),
-      radial-gradient(ellipse at 85% 85%, rgba(214, 40, 40, 0.06) 0%, transparent 55%);
+      radial-gradient(ellipse at 15% 15%, rgba(255, 42, 84, 0.15) 0%, transparent 40%),
+      radial-gradient(ellipse at 85% 85%, rgba(0, 255, 163, 0.1) 0%, transparent 40%),
+      radial-gradient(ellipse at 50% 50%, rgba(255, 215, 0, 0.05) 0%, transparent 60%);
     min-height: 100dvh;
-    color: #6B4423;
+    color: #E2E8F0;
+    /* Optional: add a subtle noise texture if possible, but dark gradient works well too */
   }
 
   h1, h2, h3, h4 {
-    font-family: var(--font-lilita), cursive;
+    font-family: var(--font-outfit), sans-serif;
   }
 
   * {
     box-sizing: border-box;
   }
 
-  /* Remove number input spinners for cleaner look */
+  /* Custom Scrollbar for premium feel */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(10, 10, 26, 0.8);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+  }
+
+  /* Remove number input spinners */
   input[type='number']::-webkit-outer-spin-button,
   input[type='number']::-webkit-inner-spin-button {
     -webkit-appearance: none;
@@ -32,10 +49,13 @@
   }
 }
 
-/* SVG flag transform origin fix */
 @layer utilities {
   .flag-sway {
     transform-box: fill-box;
     transform-origin: top center;
+  }
+  
+  .glass-panel {
+    @apply bg-glass-white backdrop-blur-md border border-glass-border shadow-glass rounded-2xl;
   }
 }

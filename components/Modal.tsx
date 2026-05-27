@@ -32,15 +32,15 @@ export default function Modal({ open, title, onClose, children, maxWidth = 'max-
   return (
     <div
       ref={overlayRef}
-      className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-fogueira-dark/50 backdrop-blur-sm"
+      className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-night-900/80 backdrop-blur-md"
       onClick={(e) => { if (e.target === overlayRef.current) onClose(); }}
     >
-      <div className={`bg-kraft-50 rounded-2xl shadow-2xl w-full ${maxWidth} overflow-hidden`}>
-        <div className="flex items-center justify-between px-5 py-4 border-b border-kraft-200">
-          <h2 className="font-display text-lg text-fogueira-dark">{title}</h2>
+      <div className={`bg-night-800 border border-white/10 rounded-2xl shadow-[0_0_40px_rgba(0,0,0,0.8)] w-full ${maxWidth} overflow-hidden animate-rise`}>
+        <div className="flex items-center justify-between px-5 py-4 border-b border-white/10 bg-white/5">
+          <h2 className="font-display text-xl text-white">{title}</h2>
           <button
             onClick={onClose}
-            className="text-fogueira/60 hover:text-fogueira transition-colors rounded-lg p-1"
+            className="text-slate-400 hover:text-white hover:bg-white/10 transition-colors rounded-lg p-1.5"
             aria-label="Fechar modal"
           >
             <X size={20} />

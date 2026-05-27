@@ -1,21 +1,21 @@
 import type { Metadata } from 'next';
-import { Lilita_One, Nunito } from 'next/font/google';
+import { Outfit, Inter } from 'next/font/google';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ToastProvider from '@/components/ToastProvider';
 
-const lilita = Lilita_One({
-  weight: '400',
+const outfit = Outfit({
+  weight: ['400', '600', '700', '800'],
   subsets: ['latin'],
-  variable: '--font-lilita',
+  variable: '--font-outfit',
   display: 'swap',
 });
 
-const nunito = Nunito({
-  weight: ['400', '600', '700'],
+const inter = Inter({
+  weight: ['400', '500', '600', '700'],
   subsets: ['latin'],
-  variable: '--font-nunito',
+  variable: '--font-inter',
   display: 'swap',
 });
 
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={`${lilita.variable} ${nunito.variable}`}>
+    <html lang="pt-BR" className={`${outfit.variable} ${inter.variable}`}>
       <body>
         <ToastProvider>
           <Header />
